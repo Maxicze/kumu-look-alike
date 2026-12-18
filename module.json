@@ -1,0 +1,39 @@
+{
+  "id": "kumu-look-alike",
+  "title": "Maxicze's KumuLookAlike",
+  "description": "KumuLookAlike – relationship maps for Foundry that look and work like Kumu (kumu.io): elements and typed, directed connections, force layout, focus, filters, a profile panel and the same keyboard shortcuts and mouse gestures. Opens as its own page in the browser, by direct link, @RelMap journal links or a Foundry window, with per-user visibility of every map, element and connection. English and Polish. Not affiliated with Kumu.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Maxicze",
+      "url": "https://github.com/Maxicze"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "esmodules": [
+    "scripts/module.js"
+  ],
+  "styles": [
+    "styles/module.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl.json"
+    }
+  ],
+  "url": "https://github.com/Maxicze/kumu-look-alike",
+  "manifest": "https://github.com/Maxicze/kumu-look-alike/releases/latest/download/module.json",
+  "download": "https://github.com/Maxicze/kumu-look-alike/releases/download/Ver.0.1.0/kumu-look-alike.zip",
+  "readme": "https://github.com/Maxicze/kumu-look-alike#readme",
+  "bugs": "https://github.com/Maxicze/kumu-look-alike/issues"
+}

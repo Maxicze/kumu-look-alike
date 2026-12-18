@@ -1,0 +1,27 @@
+/* Maxicze's KumuLookAlike – inside Foundry */
+
+.relmaps-tab .relmaps-head { padding: 8px; display: flex; flex-direction: column; gap: 6px; }
+.relmaps-tab .relmaps-head h2 { margin: 0; font-size: var(--font-size-16); border: 0; }
+.relmaps-tab .relmaps-actions { display: flex; gap: 4px; }
+.relmaps-tab .relmaps-actions button { flex: 1; font-size: var(--font-size-12); }
+.relmaps-tab .relmaps-list { list-style: none; margin: 0; padding: 0 4px; overflow-y: auto; }
+.relmaps-tab .relmaps-list li { display: flex; align-items: center; gap: 6px; padding: 6px; border-bottom: 1px solid var(--color-border-dark-5, rgba(0,0,0,.2)); }
+.relmaps-tab .relmaps-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
+.relmaps-tab .relmaps-count { opacity: .6; font-size: var(--font-size-12); }
+.relmaps-tab .relmaps-row-actions { display: flex; gap: 8px; opacity: .75; }
+.relmaps-tab .relmaps-row-actions a:hover { opacity: 1; text-shadow: 0 0 6px var(--color-shadow-primary); }
+.relmaps-tab .relmaps-empty { opacity: .7; font-style: italic; }
+.relmaps-tab .relmaps-hint { font-size: var(--font-size-12); opacity: .65; padding: 8px; margin: 0; }
+
+a.relmaps-link {
+  background: var(--color-bg-btn, #ddd);
+  padding: 1px 5px;
+  border: 1px solid var(--color-border-dark-tertiary, #7a7971);
+  border-radius: 2px;
+  white-space: nowrap;
+  word-break: break-all;
+}
+a.relmaps-link.broken { opacity: .6; text-decoration: line-through; }
+
+.relmaps-window .window-content { padding: 0; overflow: hidden; }
+.relmaps-window iframe { width: 100%; height: 100%; border: 0; display: block; background: #f3f3f3; }
